@@ -1,0 +1,21 @@
+[project]
+name = "AI-Resume-Analyzer"
+version = "0.1.0"
+description = "An AI project to analyze and evaluate resumes based on keywords."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "PyPDF2",
+    "python-docx",
+    "spacy"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+]
